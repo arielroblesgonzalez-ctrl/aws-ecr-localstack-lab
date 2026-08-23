@@ -1,6 +1,6 @@
 # Amazon ECR Tutorial
 
-## LocalStack Alternative (Optional)
+## LocalStack Alternative (Optional )
 
 You can use [LocalStack](https://localstack.cloud/) to run the same demonstrations locally without incurring AWS costs. The commands are identical to the AWS CLI after setting up the alias below.
 
